@@ -1,0 +1,274 @@
+{
+  "regex_missed": [
+    {
+      "text": "\"Dear Carmen, As our National Brand Architect, we need you to conduct an internal audit of our Usability operations, specifically focused on our compliance with Administrative Law.",
+      "types": [
+        "FIRSTNAME",
+        "JOBAREA",
+        "JOBTITLE"
+      ]
+    },
+    {
+      "text": "As our Investor Program Supervisor, could you please investigate?",
+      "types": [
+        "JOBTITLE"
+      ]
+    },
+    {
+      "text": "As Nurses, we often work the Southwest wing in shifts.",
+      "types": [
+        "ORDINALDIRECTION"
+      ]
+    },
+    {
+      "text": "We have a slot in the Southwest wing.",
+      "types": [
+        "ORDINALDIRECTION"
+      ]
+    },
+    {
+      "text": "Dear Rocky, the results prove the efficacy of alternative medicine on people your age (40).",
+      "types": [
+        "AGE",
+        "FIRSTNAME"
+      ]
+    },
+    {
+      "text": "Dakota, congratulations on getting elected as our class president.",
+      "types": [
+        "MIDDLENAME"
+      ]
+    },
+    {
+      "text": "Hello Coy, You're accepted to our program!",
+      "types": [
+        "FIRSTNAME"
+      ]
+    },
+    {
+      "text": "The program fee is $U0.2m.",
+      "types": [
+        "AMOUNT",
+        "CURRENCYSYMBOL"
+      ]
+    },
+    {
+      "text": "Please allocate digital resources for 12 years old students accessing courses online.",
+      "types": [
+        "AGE"
+      ]
+    },
+    {
+      "text": "Approx budget is Belize Dollar\ufdfc868k.",
+      "types": [
+        "AMOUNT",
+        "CURRENCY",
+        "CURRENCYSYMBOL"
+      ]
+    },
+    {
+      "text": "For security, use 3159 to access the room.",
+      "types": [
+        "PIN"
+      ]
+    },
+    {
+      "text": "Have reviewed all the zoning codes for 645 Center Street.",
+      "types": [
+        "BUILDINGNUMBER",
+        "STREET"
+      ]
+    },
+    {
+      "text": "\"A research paper on the effectiveness of our treatment methods in Gwynedd County is needed.",
+      "types": [
+        "COUNTY"
+      ]
+    },
+    {
+      "text": "It would cover concepts such as issuer identification number (jcb) and card verification value (936).",
+      "types": [
+        "CREDITCARDCVV",
+        "CREDITCARDISSUER"
+      ]
+    },
+    {
+      "text": "Can we schedule a follow-up with our Trigender customer?",
+      "types": [
+        "GENDER"
+      ]
+    }
+  ],
+  "regex_false_alarms": [
+    {
+      "text": "And if there's any changes in your personal info, REPORT IMMEDIATELY IN THE SYSTEM.",
+      "types": []
+    },
+    {
+      "text": "Email your ideas to policy@reform.edu.",
+      "types": []
+    },
+    {
+      "text": "Could we discuss the possible risks in a 2:00 PM conference call?",
+      "types": []
+    },
+    {
+      "text": "We have arranged an online consultation with one of our clients scheduled at 8:00 PM sharp.",
+      "types": []
+    }
+  ],
+  "tfidf_chars_missed": [
+    {
+      "text": "Please approve this and provide the necessary funds from the Bhutanese Ngultrum budget.",
+      "types": [
+        "CURRENCYNAME"
+      ]
+    },
+    {
+      "text": "We highly suggest modifying your 0pCLOYf0mLfv to prevent unauthorized access.",
+      "types": [
+        "PASSWORD"
+      ]
+    },
+    {
+      "text": "I kindly request a breakdown of the proposed changes in the departments you're in charge of Program.",
+      "types": [
+        "JOBAREA"
+      ]
+    },
+    {
+      "text": "This is to support our Program learning initiatives.",
+      "types": [
+        "JOBAREA"
+      ]
+    },
+    {
+      "text": "A small N$ fee for this service.",
+      "types": [
+        "CURRENCYSYMBOL"
+      ]
+    },
+    {
+      "text": "We plan to discuss the psychology behind effective team dynamics in the Research.",
+      "types": [
+        "JOBAREA"
+      ]
+    },
+    {
+      "text": "We used CZK happygas for pain management.",
+      "types": [
+        "CURRENCYCODE"
+      ]
+    },
+    {
+      "text": "Mobility team, prepare accordingly!",
+      "types": [
+        "JOBAREA"
+      ]
+    },
+    {
+      "text": "This is a sensitive subject and your expertise in the Applications will greatly improve the quality of the content.",
+      "types": [
+        "JOBAREA"
+      ]
+    },
+    {
+      "text": "This might impact the Quality project.",
+      "types": [
+        "JOBAREA"
+      ]
+    },
+    {
+      "text": "Would you be free at 12 to brainstorm ways to exploit this trend?",
+      "types": [
+        "TIME"
+      ]
+    },
+    {
+      "text": "Got someone from Sallyside interested.",
+      "types": [
+        "CITY"
+      ]
+    },
+    {
+      "text": "Greetings Clint32, This is a confirmation that your family therapy seats have been booked.",
+      "types": [
+        "USERNAME"
+      ]
+    },
+    {
+      "text": "I feel we could find something interesting there - Ike\"",
+      "types": [
+        "FIRSTNAME"
+      ]
+    },
+    {
+      "text": "She will be contacting you soon with updates related to Walker's progress.",
+      "types": [
+        "FIRSTNAME"
+      ]
+    }
+  ],
+  "tfidf_chars_false_alarms": [
+    {
+      "text": "And if there's any changes in your personal info, REPORT IMMEDIATELY IN THE SYSTEM.",
+      "types": []
+    },
+    {
+      "text": "Hello team, should we include lessons on credit card security?",
+      "types": []
+    },
+    {
+      "text": "Today's session will focus on acknowledging and transforming negative beliefs.",
+      "types": []
+    },
+    {
+      "text": "High risk pregnancy, possible pre-eclampsia.",
+      "types": []
+    },
+    {
+      "text": "As part of our thrust to better integrate Industrial-Organizational psychology in our practice, the process will be comprehensive.",
+      "types": []
+    },
+    {
+      "text": "Moving during her developmental age has affected her greatly.",
+      "types": []
+    },
+    {
+      "text": "Faculty's views are also positive. Good job!",
+      "types": []
+    },
+    {
+      "text": "Free e-book on the latest Chronic Disease Management techniques!",
+      "types": []
+    },
+    {
+      "text": "I'd like to make a donation to the Nutrition Fund.",
+      "types": []
+    },
+    {
+      "text": "You may see it reflected in your account within 1-2 business days.",
+      "types": []
+    },
+    {
+      "text": "Consult with ur doctor.",
+      "types": []
+    },
+    {
+      "text": "For those who cannot make it to the venue, a live stream link will be sent in by email.",
+      "types": []
+    },
+    {
+      "text": "Hi, just signed up for a new start-up venture.",
+      "types": []
+    },
+    {
+      "text": "I had an appointment scheduled with Dr.",
+      "types": []
+    },
+    {
+      "text": "We're hosting a Geometry seminar tomorrow.",
+      "types": []
+    }
+  ]
+}

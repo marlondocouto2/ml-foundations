@@ -3,7 +3,7 @@ name: tests
 on: [push, pull_request]
 
 jobs:
-  test:
+  rio-airbnb:
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -16,3 +16,17 @@ jobs:
       - run: pip install -r requirements.txt
       - run: pytest -q
       - run: python scripts/run_lesson.py
+
+  pii-detector:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: 02-pii-detector
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      # Unit tests only: they use small hand-made examples, so CI doesn't download the dataset.
+      - run: pytest -q
