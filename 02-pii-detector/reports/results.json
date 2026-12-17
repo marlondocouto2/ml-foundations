@@ -1,0 +1,1252 @@
+{
+  "dataset": "ai4privacy/pii-masking-200k",
+  "language": "en",
+  "target_recall": 0.99,
+  "data": {
+    "train": {
+      "messages": 30412,
+      "sentences": 65316,
+      "pii_share": 0.8216
+    },
+    "val": {
+      "messages": 6458,
+      "sentences": 13728,
+      "pii_share": 0.8183
+    },
+    "test": {
+      "messages": 6631,
+      "sentences": 14184,
+      "pii_share": 0.8137
+    }
+  },
+  "results": [
+    {
+      "model": "flag_everything",
+      "recall": 1.0,
+      "false_alarm_rate": 1.0,
+      "precision": 0.8137337845459673,
+      "missed_pii_sentences": 0,
+      "false_alarms": 2642,
+      "pii_sentences": 11542,
+      "clean_sentences": 2642,
+      "by_family": {
+        "Names": {
+          "n": 3516,
+          "recall": 1.0
+        },
+        "Contact": {
+          "n": 1331,
+          "recall": 1.0
+        },
+        "Address and location": {
+          "n": 2297,
+          "recall": 1.0
+        },
+        "Money and accounts": {
+          "n": 2700,
+          "recall": 1.0
+        },
+        "Government IDs": {
+          "n": 492,
+          "recall": 1.0
+        },
+        "Online and devices": {
+          "n": 1975,
+          "recall": 1.0
+        },
+        "Dates and times": {
+          "n": 1665,
+          "recall": 1.0
+        },
+        "Personal traits": {
+          "n": 864,
+          "recall": 1.0
+        },
+        "Work": {
+          "n": 1533,
+          "recall": 1.0
+        }
+      },
+      "by_type": {
+        "ACCOUNTNAME": {
+          "n": 425,
+          "recall": 1.0
+        },
+        "ACCOUNTNUMBER": {
+          "n": 409,
+          "recall": 1.0
+        },
+        "AGE": {
+          "n": 342,
+          "recall": 1.0
+        },
+        "AMOUNT": {
+          "n": 471,
+          "recall": 1.0
+        },
+        "BIC": {
+          "n": 122,
+          "recall": 1.0
+        },
+        "BITCOINADDRESS": {
+          "n": 362,
+          "recall": 1.0
+        },
+        "BUILDINGNUMBER": {
+          "n": 422,
+          "recall": 1.0
+        },
+        "CITY": {
+          "n": 409,
+          "recall": 1.0
+        },
+        "COMPANYNAME": {
+          "n": 359,
+          "recall": 1.0
+        },
+        "COUNTY": {
+          "n": 396,
+          "recall": 1.0
+        },
+        "CREDITCARDCVV": {
+          "n": 120,
+          "recall": 1.0
+        },
+        "CREDITCARDISSUER": {
+          "n": 233,
+          "recall": 1.0
+        },
+        "CREDITCARDNUMBER": {
+          "n": 408,
+          "recall": 1.0
+        },
+        "CURRENCY": {
+          "n": 297,
+          "recall": 1.0
+        },
+        "CURRENCYCODE": {
+          "n": 129,
+          "recall": 1.0
+        },
+        "CURRENCYNAME": {
+          "n": 120,
+          "recall": 1.0
+        },
+        "CURRENCYSYMBOL": {
+          "n": 374,
+          "recall": 1.0
+        },
+        "DATE": {
+          "n": 691,
+          "recall": 1.0
+        },
+        "DOB": {
+          "n": 359,
+          "recall": 1.0
+        },
+        "EMAIL": {
+          "n": 616,
+          "recall": 1.0
+        },
+        "ETHEREUMADDRESS": {
+          "n": 253,
+          "recall": 1.0
+        },
+        "EYECOLOR": {
+          "n": 135,
+          "recall": 1.0
+        },
+        "FIRSTNAME": {
+          "n": 1969,
+          "recall": 1.0
+        },
+        "GENDER": {
+          "n": 321,
+          "recall": 1.0
+        },
+        "HEIGHT": {
+          "n": 137,
+          "recall": 1.0
+        },
+        "IBAN": {
+          "n": 267,
+          "recall": 1.0
+        },
+        "IP": {
+          "n": 311,
+          "recall": 1.0
+        },
+        "IPV4": {
+          "n": 412,
+          "recall": 1.0
+        },
+        "IPV6": {
+          "n": 342,
+          "recall": 1.0
+        },
+        "JOBAREA": {
+          "n": 464,
+          "recall": 1.0
+        },
+        "JOBTITLE": {
+          "n": 461,
+          "recall": 1.0
+        },
+        "JOBTYPE": {
+          "n": 422,
+          "recall": 1.0
+        },
+        "LASTNAME": {
+          "n": 700,
+          "recall": 1.0
+        },
+        "LITECOINADDRESS": {
+          "n": 159,
+          "recall": 1.0
+        },
+        "MAC": {
+          "n": 177,
+          "recall": 1.0
+        },
+        "MASKEDNUMBER": {
+          "n": 334,
+          "recall": 1.0
+        },
+        "MIDDLENAME": {
+          "n": 452,
+          "recall": 1.0
+        },
+        "NEARBYGPSCOORDINATE": {
+          "n": 230,
+          "recall": 1.0
+        },
+        "ORDINALDIRECTION": {
+          "n": 177,
+          "recall": 1.0
+        },
+        "PASSWORD": {
+          "n": 413,
+          "recall": 1.0
+        },
+        "PHONEIMEI": {
+          "n": 293,
+          "recall": 1.0
+        },
+        "PHONENUMBER": {
+          "n": 349,
+          "recall": 1.0
+        },
+        "PIN": {
+          "n": 100,
+          "recall": 1.0
+        },
+        "PREFIX": {
+          "n": 523,
+          "recall": 1.0
+        },
+        "SECONDARYADDRESS": {
+          "n": 337,
+          "recall": 1.0
+        },
+        "SEX": {
+          "n": 385,
+          "recall": 1.0
+        },
+        "SSN": {
+          "n": 299,
+          "recall": 1.0
+        },
+        "STATE": {
+          "n": 407,
+          "recall": 1.0
+        },
+        "STREET": {
+          "n": 445,
+          "recall": 1.0
+        },
+        "TIME": {
+          "n": 454,
+          "recall": 1.0
+        },
+        "URL": {
+          "n": 446,
+          "recall": 1.0
+        },
+        "USERAGENT": {
+          "n": 330,
+          "recall": 1.0
+        },
+        "USERNAME": {
+          "n": 453,
+          "recall": 1.0
+        },
+        "VEHICLEVIN": {
+          "n": 137,
+          "recall": 1.0
+        },
+        "VEHICLEVRM": {
+          "n": 126,
+          "recall": 1.0
+        },
+        "ZIPCODE": {
+          "n": 330,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "model": "regex",
+      "recall": 0.6095997227516895,
+      "false_alarm_rate": 0.001514004542013626,
+      "precision": 0.9994318181818181,
+      "missed_pii_sentences": 4506,
+      "false_alarms": 4,
+      "pii_sentences": 11542,
+      "clean_sentences": 2642,
+      "by_family": {
+        "Names": {
+          "n": 3516,
+          "recall": 0.5054038680318543
+        },
+        "Contact": {
+          "n": 1331,
+          "recall": 0.9646882043576258
+        },
+        "Address and location": {
+          "n": 2297,
+          "recall": 0.4588593818023509
+        },
+        "Money and accounts": {
+          "n": 2700,
+          "recall": 0.8311111111111111
+        },
+        "Government IDs": {
+          "n": 492,
+          "recall": 0.6524390243902439
+        },
+        "Online and devices": {
+          "n": 1975,
+          "recall": 0.9827848101265823
+        },
+        "Dates and times": {
+          "n": 1665,
+          "recall": 0.6654654654654655
+        },
+        "Personal traits": {
+          "n": 864,
+          "recall": 0.2662037037037037
+        },
+        "Work": {
+          "n": 1533,
+          "recall": 0.2896281800391389
+        }
+      },
+      "by_type": {
+        "ACCOUNTNAME": {
+          "n": 425,
+          "recall": 0.5811764705882353
+        },
+        "ACCOUNTNUMBER": {
+          "n": 409,
+          "recall": 0.9975550122249389
+        },
+        "AGE": {
+          "n": 342,
+          "recall": 0.2573099415204678
+        },
+        "AMOUNT": {
+          "n": 471,
+          "recall": 0.7707006369426752
+        },
+        "BIC": {
+          "n": 122,
+          "recall": 1.0
+        },
+        "BITCOINADDRESS": {
+          "n": 362,
+          "recall": 1.0
+        },
+        "BUILDINGNUMBER": {
+          "n": 422,
+          "recall": 0.533175355450237
+        },
+        "CITY": {
+          "n": 409,
+          "recall": 0.4058679706601467
+        },
+        "COMPANYNAME": {
+          "n": 359,
+          "recall": 0.3147632311977716
+        },
+        "COUNTY": {
+          "n": 396,
+          "recall": 0.2702020202020202
+        },
+        "CREDITCARDCVV": {
+          "n": 120,
+          "recall": 0.675
+        },
+        "CREDITCARDISSUER": {
+          "n": 233,
+          "recall": 0.7553648068669528
+        },
+        "CREDITCARDNUMBER": {
+          "n": 408,
+          "recall": 0.9975490196078431
+        },
+        "CURRENCY": {
+          "n": 297,
+          "recall": 0.622895622895623
+        },
+        "CURRENCYCODE": {
+          "n": 129,
+          "recall": 0.4108527131782946
+        },
+        "CURRENCYNAME": {
+          "n": 120,
+          "recall": 0.38333333333333336
+        },
+        "CURRENCYSYMBOL": {
+          "n": 374,
+          "recall": 0.7085561497326203
+        },
+        "DATE": {
+          "n": 691,
+          "recall": 0.8017366136034733
+        },
+        "DOB": {
+          "n": 359,
+          "recall": 0.7827298050139275
+        },
+        "EMAIL": {
+          "n": 616,
+          "recall": 1.0
+        },
+        "ETHEREUMADDRESS": {
+          "n": 253,
+          "recall": 1.0
+        },
+        "EYECOLOR": {
+          "n": 135,
+          "recall": 0.15555555555555556
+        },
+        "FIRSTNAME": {
+          "n": 1969,
+          "recall": 0.40832910106653125
+        },
+        "GENDER": {
+          "n": 321,
+          "recall": 0.29595015576323985
+        },
+        "HEIGHT": {
+          "n": 137,
+          "recall": 0.16058394160583941
+        },
+        "IBAN": {
+          "n": 267,
+          "recall": 1.0
+        },
+        "IP": {
+          "n": 311,
+          "recall": 1.0
+        },
+        "IPV4": {
+          "n": 412,
+          "recall": 1.0
+        },
+        "IPV6": {
+          "n": 342,
+          "recall": 1.0
+        },
+        "JOBAREA": {
+          "n": 464,
+          "recall": 0.2952586206896552
+        },
+        "JOBTITLE": {
+          "n": 461,
+          "recall": 0.29067245119305857
+        },
+        "JOBTYPE": {
+          "n": 422,
+          "recall": 0.25829383886255924
+        },
+        "LASTNAME": {
+          "n": 700,
+          "recall": 0.6742857142857143
+        },
+        "LITECOINADDRESS": {
+          "n": 159,
+          "recall": 1.0
+        },
+        "MAC": {
+          "n": 177,
+          "recall": 1.0
+        },
+        "MASKEDNUMBER": {
+          "n": 334,
+          "recall": 0.9970059880239521
+        },
+        "MIDDLENAME": {
+          "n": 452,
+          "recall": 0.4247787610619469
+        },
+        "NEARBYGPSCOORDINATE": {
+          "n": 230,
+          "recall": 0.9869565217391304
+        },
+        "ORDINALDIRECTION": {
+          "n": 177,
+          "recall": 0.23163841807909605
+        },
+        "PASSWORD": {
+          "n": 413,
+          "recall": 0.9176755447941889
+        },
+        "PHONEIMEI": {
+          "n": 293,
+          "recall": 1.0
+        },
+        "PHONENUMBER": {
+          "n": 349,
+          "recall": 0.8653295128939829
+        },
+        "PIN": {
+          "n": 100,
+          "recall": 0.4
+        },
+        "PREFIX": {
+          "n": 523,
+          "recall": 0.8393881453154876
+        },
+        "SECONDARYADDRESS": {
+          "n": 337,
+          "recall": 0.42136498516320475
+        },
+        "SEX": {
+          "n": 385,
+          "recall": 0.2935064935064935
+        },
+        "SSN": {
+          "n": 299,
+          "recall": 0.9264214046822743
+        },
+        "STATE": {
+          "n": 407,
+          "recall": 0.3759213759213759
+        },
+        "STREET": {
+          "n": 445,
+          "recall": 0.451685393258427
+        },
+        "TIME": {
+          "n": 454,
+          "recall": 0.7577092511013216
+        },
+        "URL": {
+          "n": 446,
+          "recall": 1.0
+        },
+        "USERAGENT": {
+          "n": 330,
+          "recall": 1.0
+        },
+        "USERNAME": {
+          "n": 453,
+          "recall": 0.7505518763796909
+        },
+        "VEHICLEVIN": {
+          "n": 137,
+          "recall": 0.22627737226277372
+        },
+        "VEHICLEVRM": {
+          "n": 126,
+          "recall": 0.20634920634920634
+        },
+        "ZIPCODE": {
+          "n": 330,
+          "recall": 0.996969696969697
+        }
+      },
+      "per_rule": {
+        "email": {
+          "fires_on_pii": 616,
+          "fires_on_clean": 1
+        },
+        "url": {
+          "fires_on_pii": 447,
+          "fires_on_clean": 0
+        },
+        "phone": {
+          "fires_on_pii": 1547,
+          "fires_on_clean": 0
+        },
+        "card_or_long_number": {
+          "fires_on_pii": 1020,
+          "fires_on_clean": 0
+        },
+        "iban": {
+          "fires_on_pii": 274,
+          "fires_on_clean": 0
+        },
+        "bic": {
+          "fires_on_pii": 134,
+          "fires_on_clean": 1
+        },
+        "crypto_address": {
+          "fires_on_pii": 564,
+          "fires_on_clean": 0
+        },
+        "amount": {
+          "fires_on_pii": 137,
+          "fires_on_clean": 0
+        },
+        "ssn": {
+          "fires_on_pii": 59,
+          "fires_on_clean": 0
+        },
+        "number_5plus": {
+          "fires_on_pii": 2183,
+          "fires_on_clean": 0
+        },
+        "ip_v4": {
+          "fires_on_pii": 625,
+          "fires_on_clean": 0
+        },
+        "ip_v6_or_mac": {
+          "fires_on_pii": 741,
+          "fires_on_clean": 0
+        },
+        "user_agent": {
+          "fires_on_pii": 263,
+          "fires_on_clean": 0
+        },
+        "random_token": {
+          "fires_on_pii": 1359,
+          "fires_on_clean": 0
+        },
+        "date": {
+          "fires_on_pii": 1200,
+          "fires_on_clean": 0
+        },
+        "time": {
+          "fires_on_pii": 495,
+          "fires_on_clean": 2
+        },
+        "gps": {
+          "fires_on_pii": 225,
+          "fires_on_clean": 0
+        },
+        "title_before_name": {
+          "fires_on_pii": 441,
+          "fires_on_clean": 0
+        }
+      }
+    },
+    {
+      "model": "tfidf_words",
+      "recall": 0.9900363888407555,
+      "false_alarm_rate": 0.5620741862225587,
+      "precision": 0.8849907063197026,
+      "missed_pii_sentences": 115,
+      "false_alarms": 1485,
+      "pii_sentences": 11542,
+      "clean_sentences": 2642,
+      "by_family": {
+        "Names": {
+          "n": 3516,
+          "recall": 0.9815130830489193
+        },
+        "Contact": {
+          "n": 1331,
+          "recall": 0.9977460555972952
+        },
+        "Address and location": {
+          "n": 2297,
+          "recall": 0.9960818458859382
+        },
+        "Money and accounts": {
+          "n": 2700,
+          "recall": 0.9922222222222222
+        },
+        "Government IDs": {
+          "n": 492,
+          "recall": 0.9898373983739838
+        },
+        "Online and devices": {
+          "n": 1975,
+          "recall": 0.9984810126582279
+        },
+        "Dates and times": {
+          "n": 1665,
+          "recall": 1.0
+        },
+        "Personal traits": {
+          "n": 864,
+          "recall": 0.9988425925925926
+        },
+        "Work": {
+          "n": 1533,
+          "recall": 0.9941291585127201
+        }
+      },
+      "by_type": {
+        "ACCOUNTNAME": {
+          "n": 425,
+          "recall": 1.0
+        },
+        "ACCOUNTNUMBER": {
+          "n": 409,
+          "recall": 0.9951100244498777
+        },
+        "AGE": {
+          "n": 342,
+          "recall": 1.0
+        },
+        "AMOUNT": {
+          "n": 471,
+          "recall": 0.9978768577494692
+        },
+        "BIC": {
+          "n": 122,
+          "recall": 0.9918032786885246
+        },
+        "BITCOINADDRESS": {
+          "n": 362,
+          "recall": 0.9972375690607734
+        },
+        "BUILDINGNUMBER": {
+          "n": 422,
+          "recall": 0.995260663507109
+        },
+        "CITY": {
+          "n": 409,
+          "recall": 0.9951100244498777
+        },
+        "COMPANYNAME": {
+          "n": 359,
+          "recall": 0.9972144846796658
+        },
+        "COUNTY": {
+          "n": 396,
+          "recall": 0.9974747474747475
+        },
+        "CREDITCARDCVV": {
+          "n": 120,
+          "recall": 1.0
+        },
+        "CREDITCARDISSUER": {
+          "n": 233,
+          "recall": 1.0
+        },
+        "CREDITCARDNUMBER": {
+          "n": 408,
+          "recall": 0.9926470588235294
+        },
+        "CURRENCY": {
+          "n": 297,
+          "recall": 1.0
+        },
+        "CURRENCYCODE": {
+          "n": 129,
+          "recall": 1.0
+        },
+        "CURRENCYNAME": {
+          "n": 120,
+          "recall": 1.0
+        },
+        "CURRENCYSYMBOL": {
+          "n": 374,
+          "recall": 0.9946524064171123
+        },
+        "DATE": {
+          "n": 691,
+          "recall": 1.0
+        },
+        "DOB": {
+          "n": 359,
+          "recall": 1.0
+        },
+        "EMAIL": {
+          "n": 616,
+          "recall": 1.0
+        },
+        "ETHEREUMADDRESS": {
+          "n": 253,
+          "recall": 0.9960474308300395
+        },
+        "EYECOLOR": {
+          "n": 135,
+          "recall": 1.0
+        },
+        "FIRSTNAME": {
+          "n": 1969,
+          "recall": 0.9761300152361605
+        },
+        "GENDER": {
+          "n": 321,
+          "recall": 1.0
+        },
+        "HEIGHT": {
+          "n": 137,
+          "recall": 1.0
+        },
+        "IBAN": {
+          "n": 267,
+          "recall": 0.9887640449438202
+        },
+        "IP": {
+          "n": 311,
+          "recall": 1.0
+        },
+        "IPV4": {
+          "n": 412,
+          "recall": 1.0
+        },
+        "IPV6": {
+          "n": 342,
+          "recall": 0.9970760233918129
+        },
+        "JOBAREA": {
+          "n": 464,
+          "recall": 0.9892241379310345
+        },
+        "JOBTITLE": {
+          "n": 461,
+          "recall": 1.0
+        },
+        "JOBTYPE": {
+          "n": 422,
+          "recall": 0.9928909952606635
+        },
+        "LASTNAME": {
+          "n": 700,
+          "recall": 0.9957142857142857
+        },
+        "LITECOINADDRESS": {
+          "n": 159,
+          "recall": 0.9937106918238994
+        },
+        "MAC": {
+          "n": 177,
+          "recall": 1.0
+        },
+        "MASKEDNUMBER": {
+          "n": 334,
+          "recall": 0.9760479041916168
+        },
+        "MIDDLENAME": {
+          "n": 452,
+          "recall": 0.9867256637168141
+        },
+        "NEARBYGPSCOORDINATE": {
+          "n": 230,
+          "recall": 1.0
+        },
+        "ORDINALDIRECTION": {
+          "n": 177,
+          "recall": 1.0
+        },
+        "PASSWORD": {
+          "n": 413,
+          "recall": 0.9951573849878934
+        },
+        "PHONEIMEI": {
+          "n": 293,
+          "recall": 1.0
+        },
+        "PHONENUMBER": {
+          "n": 349,
+          "recall": 0.9914040114613181
+        },
+        "PIN": {
+          "n": 100,
+          "recall": 0.97
+        },
+        "PREFIX": {
+          "n": 523,
+          "recall": 0.9980879541108987
+        },
+        "SECONDARYADDRESS": {
+          "n": 337,
+          "recall": 1.0
+        },
+        "SEX": {
+          "n": 385,
+          "recall": 0.9974025974025974
+        },
+        "SSN": {
+          "n": 299,
+          "recall": 0.9933110367892977
+        },
+        "STATE": {
+          "n": 407,
+          "recall": 0.995085995085995
+        },
+        "STREET": {
+          "n": 445,
+          "recall": 0.9977528089887641
+        },
+        "TIME": {
+          "n": 454,
+          "recall": 1.0
+        },
+        "URL": {
+          "n": 446,
+          "recall": 1.0
+        },
+        "USERAGENT": {
+          "n": 330,
+          "recall": 1.0
+        },
+        "USERNAME": {
+          "n": 453,
+          "recall": 0.9757174392935982
+        },
+        "VEHICLEVIN": {
+          "n": 137,
+          "recall": 0.9781021897810219
+        },
+        "VEHICLEVRM": {
+          "n": 126,
+          "recall": 0.9920634920634921
+        },
+        "ZIPCODE": {
+          "n": 330,
+          "recall": 0.9939393939393939
+        }
+      },
+      "threshold": 0.3141236864886466,
+      "average_precision": 0.9897463532120406,
+      "recall_curve": [
+        {
+          "target_recall": 0.9,
+          "threshold": 0.7555083722971212,
+          "test_recall": 0.9064286952001386,
+          "test_false_alarm_rate": 0.12414837244511734
+        },
+        {
+          "target_recall": 0.95,
+          "threshold": 0.6021265887996557,
+          "test_recall": 0.9545139490556229,
+          "test_false_alarm_rate": 0.23580620741862227
+        },
+        {
+          "target_recall": 0.98,
+          "threshold": 0.4263472665162518,
+          "test_recall": 0.9809391786518801,
+          "test_false_alarm_rate": 0.4246782740348221
+        },
+        {
+          "target_recall": 0.99,
+          "threshold": 0.3141236864886466,
+          "test_recall": 0.9900363888407555,
+          "test_false_alarm_rate": 0.5620741862225587
+        }
+      ],
+      "features": 84983
+    },
+    {
+      "model": "tfidf_chars",
+      "recall": 0.9905562294229769,
+      "false_alarm_rate": 0.11506434519303559,
+      "precision": 0.9740990031524239,
+      "missed_pii_sentences": 109,
+      "false_alarms": 304,
+      "pii_sentences": 11542,
+      "clean_sentences": 2642,
+      "by_family": {
+        "Names": {
+          "n": 3516,
+          "recall": 0.9883390216154722
+        },
+        "Contact": {
+          "n": 1331,
+          "recall": 1.0
+        },
+        "Address and location": {
+          "n": 2297,
+          "recall": 0.9956464954288202
+        },
+        "Money and accounts": {
+          "n": 2700,
+          "recall": 0.9922222222222222
+        },
+        "Government IDs": {
+          "n": 492,
+          "recall": 0.9979674796747967
+        },
+        "Online and devices": {
+          "n": 1975,
+          "recall": 0.9979746835443037
+        },
+        "Dates and times": {
+          "n": 1665,
+          "recall": 0.9975975975975976
+        },
+        "Personal traits": {
+          "n": 864,
+          "recall": 0.9872685185185185
+        },
+        "Work": {
+          "n": 1533,
+          "recall": 0.9882583170254403
+        }
+      },
+      "by_type": {
+        "ACCOUNTNAME": {
+          "n": 425,
+          "recall": 1.0
+        },
+        "ACCOUNTNUMBER": {
+          "n": 409,
+          "recall": 1.0
+        },
+        "AGE": {
+          "n": 342,
+          "recall": 0.9970760233918129
+        },
+        "AMOUNT": {
+          "n": 471,
+          "recall": 1.0
+        },
+        "BIC": {
+          "n": 122,
+          "recall": 1.0
+        },
+        "BITCOINADDRESS": {
+          "n": 362,
+          "recall": 1.0
+        },
+        "BUILDINGNUMBER": {
+          "n": 422,
+          "recall": 0.9976303317535545
+        },
+        "CITY": {
+          "n": 409,
+          "recall": 0.9877750611246944
+        },
+        "COMPANYNAME": {
+          "n": 359,
+          "recall": 1.0
+        },
+        "COUNTY": {
+          "n": 396,
+          "recall": 0.9924242424242424
+        },
+        "CREDITCARDCVV": {
+          "n": 120,
+          "recall": 0.975
+        },
+        "CREDITCARDISSUER": {
+          "n": 233,
+          "recall": 0.9957081545064378
+        },
+        "CREDITCARDNUMBER": {
+          "n": 408,
+          "recall": 1.0
+        },
+        "CURRENCY": {
+          "n": 297,
+          "recall": 0.9966329966329966
+        },
+        "CURRENCYCODE": {
+          "n": 129,
+          "recall": 0.937984496124031
+        },
+        "CURRENCYNAME": {
+          "n": 120,
+          "recall": 0.9666666666666667
+        },
+        "CURRENCYSYMBOL": {
+          "n": 374,
+          "recall": 0.9946524064171123
+        },
+        "DATE": {
+          "n": 691,
+          "recall": 1.0
+        },
+        "DOB": {
+          "n": 359,
+          "recall": 1.0
+        },
+        "EMAIL": {
+          "n": 616,
+          "recall": 1.0
+        },
+        "ETHEREUMADDRESS": {
+          "n": 253,
+          "recall": 1.0
+        },
+        "EYECOLOR": {
+          "n": 135,
+          "recall": 0.9481481481481482
+        },
+        "FIRSTNAME": {
+          "n": 1969,
+          "recall": 0.9822244794311833
+        },
+        "GENDER": {
+          "n": 321,
+          "recall": 0.9937694704049844
+        },
+        "HEIGHT": {
+          "n": 137,
+          "recall": 0.9854014598540146
+        },
+        "IBAN": {
+          "n": 267,
+          "recall": 1.0
+        },
+        "IP": {
+          "n": 311,
+          "recall": 1.0
+        },
+        "IPV4": {
+          "n": 412,
+          "recall": 1.0
+        },
+        "IPV6": {
+          "n": 342,
+          "recall": 1.0
+        },
+        "JOBAREA": {
+          "n": 464,
+          "recall": 0.9676724137931034
+        },
+        "JOBTITLE": {
+          "n": 461,
+          "recall": 1.0
+        },
+        "JOBTYPE": {
+          "n": 422,
+          "recall": 0.9928909952606635
+        },
+        "LASTNAME": {
+          "n": 700,
+          "recall": 0.9985714285714286
+        },
+        "LITECOINADDRESS": {
+          "n": 159,
+          "recall": 1.0
+        },
+        "MAC": {
+          "n": 177,
+          "recall": 1.0
+        },
+        "MASKEDNUMBER": {
+          "n": 334,
+          "recall": 1.0
+        },
+        "MIDDLENAME": {
+          "n": 452,
+          "recall": 0.995575221238938
+        },
+        "NEARBYGPSCOORDINATE": {
+          "n": 230,
+          "recall": 1.0
+        },
+        "ORDINALDIRECTION": {
+          "n": 177,
+          "recall": 1.0
+        },
+        "PASSWORD": {
+          "n": 413,
+          "recall": 0.9903147699757869
+        },
+        "PHONEIMEI": {
+          "n": 293,
+          "recall": 1.0
+        },
+        "PHONENUMBER": {
+          "n": 349,
+          "recall": 1.0
+        },
+        "PIN": {
+          "n": 100,
+          "recall": 0.98
+        },
+        "PREFIX": {
+          "n": 523,
+          "recall": 0.9961759082217974
+        },
+        "SECONDARYADDRESS": {
+          "n": 337,
+          "recall": 1.0
+        },
+        "SEX": {
+          "n": 385,
+          "recall": 1.0
+        },
+        "SSN": {
+          "n": 299,
+          "recall": 1.0
+        },
+        "STATE": {
+          "n": 407,
+          "recall": 0.9975429975429976
+        },
+        "STREET": {
+          "n": 445,
+          "recall": 1.0
+        },
+        "TIME": {
+          "n": 454,
+          "recall": 0.9933920704845814
+        },
+        "URL": {
+          "n": 446,
+          "recall": 1.0
+        },
+        "USERAGENT": {
+          "n": 330,
+          "recall": 1.0
+        },
+        "USERNAME": {
+          "n": 453,
+          "recall": 0.9955849889624724
+        },
+        "VEHICLEVIN": {
+          "n": 137,
+          "recall": 1.0
+        },
+        "VEHICLEVRM": {
+          "n": 126,
+          "recall": 0.9920634920634921
+        },
+        "ZIPCODE": {
+          "n": 330,
+          "recall": 1.0
+        }
+      },
+      "threshold": 0.4509869460941671,
+      "average_precision": 0.9986215018048754,
+      "recall_curve": [
+        {
+          "target_recall": 0.9,
+          "threshold": 0.8668115891240455,
+          "test_recall": 0.9019234101542194,
+          "test_false_alarm_rate": 0.011355034065102196
+        },
+        {
+          "target_recall": 0.95,
+          "threshold": 0.7464072889620227,
+          "test_recall": 0.951654825853405,
+          "test_false_alarm_rate": 0.025738077214231644
+        },
+        {
+          "target_recall": 0.98,
+          "threshold": 0.5580738921979044,
+          "test_recall": 0.9815456593311385,
+          "test_false_alarm_rate": 0.0757002271006813
+        },
+        {
+          "target_recall": 0.99,
+          "threshold": 0.4509869460941671,
+          "test_recall": 0.9905562294229769,
+          "test_false_alarm_rate": 0.11506434519303559
+        }
+      ],
+      "features": 174973
+    }
+  ]
+}
